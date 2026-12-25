@@ -452,8 +452,8 @@ variants: [
 id: "all-medium-jar-candle",
 name: "Medium Designer Jar Candle",
 category: "Special Candles",
-price: 320,
-packInfo: "Medium Jar",
+price: 699,
+packInfo: "Medium Jar+1 Daisy Flower+1 Bubble Candle or Sculpture Candle+1 Suprized Candle",
 description: "Hand-poured medium luxury jar candle in custom gift box.",
 defaultImage: "/images/gift/box1.jpg",
 variants: [
